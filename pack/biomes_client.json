@@ -1,0 +1,94 @@
+{
+  "biomes": {
+    "plains": {
+      "sky_color": "#7FB2FF",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "forest": {
+      "sky_color": "#7CADF5",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "flower_forest": {
+      "sky_color": "#80B2F8",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "birch_forest": {
+      "sky_color": "#80B4F6",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "taiga": {
+      "sky_color": "#77A9F0",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "snowy_plains": {
+      "sky_color": "#8CBDFF",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "snowy_taiga": {
+      "sky_color": "#88B8FA",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "mountains": {
+      "sky_color": "#6FA3F2",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "jagged_peaks": {
+      "sky_color": "#6B9FEF",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "desert": {
+      "sky_color": "#8FC1FF",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "savanna": {
+      "sky_color": "#83B6F9",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "jungle": {
+      "sky_color": "#7CB6F2",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "swamp": {
+      "sky_color": "#79A9E8",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "badlands": {
+      "sky_color": "#8CAEEF",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    },
+    "beach": {
+      "sky_color": "#84B9FA",
+      "fog_color": "#AFCDEE",
+      "water_surface_color": "#2E74C8",
+      "water_fog_color": "#0B2A48"
+    }
+  }
+}
