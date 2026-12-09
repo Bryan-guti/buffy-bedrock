@@ -33,8 +33,8 @@ Funciona en telefono, consola y Windows.
 ## Que archivos toca
 
 - `biomes_client.json`: color de cielo, niebla y agua por bioma.
-- `textures/environment/sun.png`: el sol.
-- `pack_icon.png`: el icono del paquete.
+- `textures/environment/sun.png`: el sol (lo crea el script).
+- `pack_icon.png`: el icono del paquete (lo crea el script).
 
 ## Ajustes rapidos
 
@@ -61,5 +61,5 @@ seguro y legal.
 python3 tools/make_pack.py
 ```
 
-Ese comando crea `Buffy-Bedrock.mcpack` en la carpeta de arriba. No necesita
-ninguna libreria extra: usa solo Python 3.
+Ese comando crea las dos imagenes y `Buffy-Bedrock.mcpack` en la carpeta de arriba.
+No necesita ninguna libreria extra: usa solo Python 3.
