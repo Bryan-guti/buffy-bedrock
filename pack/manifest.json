@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Buffy Bedrock",
+    "description": "Color del cielo, niebla y agua, y un sol suave. Version Bedrock de Buffy Ultra.",
+    "uuid": "6d1f5c2a-8b47-4c19-9f3e-2a6d0b7c5e11",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b39a7e64-1d05-4f2b-8c77-51e93f0a6d42",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
